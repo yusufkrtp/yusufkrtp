@@ -13,29 +13,28 @@ or remote.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/yusufkrtp/echo-design"><img src="assets/echo.webp" alt="Echo gameplay: the turquoise echo fights a serpent boss beside the player" width="100%"></a>
+<a href="https://github.com/yusufkrtp/echo-design"><img src="assets/echo.webp" alt="Echo gameplay: a boss fight in the second world" width="100%"></a>
 
 **Echo** · Android · Godot 4<br>
-<sub>Closed testing on Google Play</sub>
+*Closed testing on Google Play*
 
-A top-down survival game set in the Greek underworld. The game records your
-last 10 seconds and brings them back every 12 seconds as an echo that fights
-beside you. Six mythic bosses, eight weapons, over a hundred cards.
+A top-down survival game in the Greek underworld. Every 12 seconds, your last
+10 seconds come back as an echo that fights beside you. Six bosses, eight
+weapons, over a hundred cards.
 
-[Design documentation](https://github.com/yusufkrtp/echo-design) ·
-[yusufkrtp.com](https://yusufkrtp.com)
+[Design documentation](https://github.com/yusufkrtp/echo-design) · [Website](https://yusufkrtp.com)
 </td>
 <td width="50%" valign="top">
 <a href="https://yusufkrtp.com"><img src="assets/soulhook.webp" alt="Soulhook gameplay: a chain swing, then an ink-brush duel" width="100%"></a>
 
 **Soulhook** · PC (Steam) · Unity 6<br>
-<sub>In development, demo planned for Steam Next Fest, February 2027</sub>
+*In development · demo planned for Steam Next Fest, Feb 2027*
 
-An ink-lit 2.5D action platformer set in Diyu, the Chinese underworld. A
-free-aim soul chain lets you swing, zip and pull enemies, woven into combo
-combat with a parry.
+An ink-lit 2.5D action platformer in Diyu, the Chinese underworld. A free-aim
+soul chain lets you swing, zip and pull enemies, woven into combo combat with
+a parry.
 
-[yusufkrtp.com](https://yusufkrtp.com)
+[Website](https://yusufkrtp.com)
 </td>
 </tr>
 </table>
@@ -55,8 +54,8 @@ combat with a parry.
 
 ## Also here
 
-- [DiskLore](https://github.com/yusufkrtp/disklore): a desktop disk usage
-  explorer that explains what every folder is and whether it is safe to delete.
+[DiskLore](https://github.com/yusufkrtp/disklore), a desktop disk usage explorer
+that explains what every folder is and whether it is safe to delete.
 
 ## Contact
 
