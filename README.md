@@ -13,7 +13,7 @@ or remote.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/yusufkrtp/echo-design"><img src="assets/echo.webp" alt="Echo gameplay: a boss fight in the second world" width="100%"></a>
+<a href="https://github.com/yusufkrtp/echo-design"><img src="assets/echo-boss.webp" alt="Echo gameplay: a boss fight in the second world" width="100%"></a>
 
 **Echo** · Android · Godot 4<br>
 *Closed testing on Google Play*
@@ -22,7 +22,7 @@ A top-down survival game in the Greek underworld. Every 12 seconds, your last
 10 seconds come back as an echo that fights beside you. Six bosses, eight
 weapons, over a hundred cards.
 
-[Design documentation](https://github.com/yusufkrtp/echo-design) · [Website](https://yusufkrtp.com)
+[Design docs](https://github.com/yusufkrtp/echo-design) · [Website](https://yusufkrtp.com)
 </td>
 <td width="50%" valign="top">
 <a href="https://yusufkrtp.com"><img src="assets/soulhook.webp" alt="Soulhook gameplay: a chain swing, then an ink-brush duel" width="100%"></a>
